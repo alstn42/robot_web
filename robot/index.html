@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동양미래대학교 | 로봇소프트웨어과</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="logo-container">
+                <div class="logo-text">동양미래대학교</div>
+            </div>
+            <nav class="main-nav">
+                <a href="#">대학소개</a>
+                <a href="#">입학</a>
+                <a href="#">학부·학과</a>
+                <a href="#">학사안내</a>
+                <a href="#">대학생활</a>
+                <a href="#">사이트맵</a>
+            </nav>
+        </div>
+        <div class="dept-header">
+            <div class="dept-header-inner">
+                <div class="dept-name">로봇소프트웨어과</div>
+                <nav class="dept-nav">
+                    <a href="#" onclick="showHome()">학과소개</a>
+                    <a href="#">교육과정</a>
+                    <a href="#">교수소개</a>
+                    <a href="#" onclick="showBoard()">자유게시판</a>
+                    <a href="#">학과공지</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-card">
+                <div class="hero-content">
+                    <h1>로봇소프트웨어과</h1>
+                    <p>로봇 소프트웨어 분야를 이끌 인재양성의 중심</p>
+                    <div class="hero-info">
+                        <div class="info-item">
+                            <i data-lucide="map-pin"></i> 4호관 206호
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="phone"></i> 02-2610-1832
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="mail"></i> robot@dongyang.ac.kr
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- The generated image will be placed here -->
+                    <img src="robot_department_hero_1777857696312.png" alt="Robot Mascot">
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+            <!-- Announcements -->
+            <article class="card">
+                <div class="card-title">
+                    <span>학과공지</span>
+                    <div class="plus"><i data-lucide="plus" size="16"></i></div>
+                </div>
+                <ul class="ann-list">
+                    <li class="ann-item">
+                        <span class="ann-tag">안내</span>
+                        <a href="#" class="ann-title">2026학년도 1학기 국가장학금 2차 신청 안내</a>
+                        <span class="ann-date">2026.05.02</span>
+                    </li>
+                    <li class="ann-item">
+                        <span class="ann-tag">공지</span>
+                        <a href="#" class="ann-title">스마트팩토리실무(C4강좌) 휴보강 공지</a>
+                        <span class="ann-date">2026.04.30</span>
+                    </li>
+                    <li class="ann-item">
+                        <span class="ann-tag">채용</span>
+                        <a href="#" class="ann-title">[반도체협회] 부트캠프 전문대학 대상 채용 공고</a>
+                        <span class="ann-date">2026.04.28</span>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- Major Services -->
+            <article class="card">
+                <div class="card-title">
+                    <span>주요 서비스</span>
+                </div>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <i data-lucide="globe" class="service-icon"></i>
+                        <span class="service-name">e-서비스</span>
+                    </div>
+                    <div class="service-item">
+                        <i data-lucide="book-open" class="service-icon"></i>
+                        <span class="service-name">도서관</span>
+                    </div>
+                    <div class="service-item">
+                        <i data-lucide="mouse-pointer-2" class="service-icon"></i>
+                        <span class="service-name">수강신청</span>
+                    </div>
+                    <div class="service-item">
+                        <i data-lucide="file-text" class="service-icon"></i>
+                        <span class="service-name">증명서발급</span>
+                    </div>
+                    <div class="service-item">
+                        <i data-lucide="layout" class="service-icon"></i>
+                        <span class="service-name">MS오피스365</span>
+                    </div>
+                    <div class="service-item">
+                        <i data-lucide="user-check" class="service-icon"></i>
+                        <span class="service-name">학생종합관리</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Clubs -->
+            <article class="card">
+                <div class="card-title">
+                    <span>전공동아리</span>
+                </div>
+                <div class="club-content">
+                    <div style="background: #fafafa; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <h4 style="color: var(--primary-blue); margin-bottom: 0.5rem;">MAS (마스)</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">학교에서 배우는 것 뿐만 아니라 더 나아가 시야에 도움이 될 수 있는 로봇을 직접 만들어...</p>
+                    </div>
+                    <div style="display: flex; gap: 5px; flex-wrap: wrap;">
+                        <span style="font-size: 0.75rem; padding: 4px 10px; border: 1px solid #eee; border-radius: 20px;">MAS</span>
+                        <span style="font-size: 0.75rem; padding: 4px 10px; border: 1px solid #eee; border-radius: 20px;">MCA</span>
+                        <span style="font-size: 0.75rem; padding: 4px 10px; border: 1px solid #eee; border-radius: 20px;">MoAS</span>
+                        <span style="font-size: 0.75rem; padding: 4px 10px; border: 1px solid #eee; border-radius: 20px;">SMART</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Board Section -->
+        <section class="board-container" id="board-section">
+            <div class="board-header">
+                <h2>자유게시판</h2>
+                <button class="btn btn-primary" onclick="openWriteModal()">글쓰기</button>
+            </div>
+            <table class="board-table">
+                <thead>
+                    <tr>
+                        <th width="80">번호</th>
+                        <th>제목</th>
+                        <th width="120">작성자</th>
+                        <th width="120">날짜</th>
+                    </tr>
+                </thead>
+                <tbody id="board-list">
+                    <!-- JS will fill this -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Post Modal -->
+    <div class="modal" id="post-modal">
+        <div class="modal-content">
+            <h3 id="modal-title">게시글 작성</h3>
+            <form id="post-form" style="margin-top: 1.5rem;">
+                <input type="hidden" id="post-id">
+                <div class="form-group">
+                    <label>작성자</label>
+                    <input type="text" id="post-author" placeholder="이름을 입력하세요" required>
+                </div>
+                <div class="form-group">
+                    <label>제목</label>
+                    <input type="text" id="post-title" placeholder="제목을 입력하세요" required>
+                </div>
+                <div class="form-group">
+                    <label>내용</label>
+                    <textarea id="post-content" placeholder="내용을 입력하세요" required></textarea>
+                </div>
+                <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                    <button type="button" class="btn btn-ghost" onclick="closeModal()">취소</button>
+                    <button type="submit" class="btn btn-primary">저장</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Detail Modal -->
+    <div class="modal" id="detail-modal">
+        <div class="modal-content">
+            <div id="detail-view">
+                <h2 id="view-title" style="margin-bottom: 0.5rem;"></h2>
+                <div style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem; border-bottom: 1px solid #eee; padding-bottom: 1rem;">
+                    작성자: <span id="view-author"></span> | 날짜: <span id="view-date"></span>
+                </div>
+                <div id="view-content" style="min-height: 200px; margin-bottom: 2rem;"></div>
+                
+                <!-- Like Button -->
+                <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+                    <button class="btn btn-ghost" id="like-btn" onclick="likePost()" style="display: flex; align-items: center; gap: 8px; border: 1px solid #ddd; padding: 0.5rem 1.2rem;">
+                        <i data-lucide="thumbs-up" size="18" style="color: var(--accent-blue);"></i>
+                        추천 <span id="view-likes">0</span>
+                    </button>
+                </div>
+                
+                <div style="display: flex; gap: 10px; justify-content: flex-end; margin-bottom: 2rem;">
+                    <button class="btn btn-ghost" onclick="editPost()">수정</button>
+                    <button class="btn btn-ghost" style="color: #ff4444;" onclick="deletePost()">삭제</button>
+                    <button class="btn btn-primary" onclick="closeModal()">목록으로</button>
+                </div>
+
+                <!-- Comments -->
+                <div class="comment-section">
+                    <h4>댓글</h4>
+                    <div id="comment-list" style="margin-top: 1rem;"></div>
+                    <form id="comment-form" style="margin-top: 1.5rem; display: flex; gap: 10px;">
+                        <input type="text" id="comment-author" placeholder="이름" style="width: 100px; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;" required>
+                        <input type="text" id="comment-text" placeholder="댓글을 입력하세요" style="flex: 1; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 0.5rem 1rem;">등록</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK (Compat version) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // UI Navigation helper
+        function showBoard() {
+            document.body.classList.add('board-active');
+        }
+        function showHome() {
+            document.body.classList.remove('board-active');
+        }
+        lucide.createIcons();
+    </script>
+</body>
+</html>
